@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100d19">
+  <meta name="description" content="Aniverse — a home for the characters you imagine and the worlds you love.">
+  <title>Aniverse — Your universe, your characters</title>
+  <link rel="icon" href="./assets/aniverse-mark.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./admin.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#home" aria-label="Aniverse home">
+        <img src="./assets/aniverse-mark.svg" alt="" class="brand-mark">
+        <span>ani<span class="brand-light">verse</span><i>.</i></span>
+      </a>
+      <div class="workspace-label">YOUR SPACE</div>
+      <nav class="primary-nav" aria-label="Main navigation">
+        <button class="nav-item active" data-view="home"><span class="nav-icon">⌂</span> Home</button>
+        <button class="nav-item" data-view="characters"><span class="nav-icon">✦</span> Characters <span class="nav-count">24</span></button>
+        <button class="nav-item" data-view="groups"><span class="nav-icon">◉</span> Group chats <span class="nav-count">3</span></button>
+        <button class="nav-item" data-view="create"><span class="nav-icon">＋</span> Create character</button>
+        <button class="nav-item" data-view="admin"><span class="nav-icon">♜</span> Admin desk</button>
+      </nav>
+      <div class="sidebar-divider"></div>
+      <div class="workspace-label">YOUR GROUPS <button class="tiny-plus" data-view="groups">+</button></div>
+      <div class="group-list">
+        <button class="group-link" data-group="Moonlit Archive"><span class="group-glyph violet">月</span><span>Moonlit Archive</span><span class="online-dot"></span></button>
+        <button class="group-link" data-group="Original Worlds"><span class="group-glyph coral">✧</span><span>Original Worlds</span><span class="group-unread">2</span></button>
+        <button class="group-link" data-group="Anime Afterhours"><span class="group-glyph blue">夜</span><span>Anime Afterhours</span></button>
+      </div>
+      <div class="sidebar-spacer"></div>
+      <div class="sidebar-profile">
+        <div class="avatar avatar-user">KA</div>
+        <div class="profile-copy"><b>Kai Arata</b><span>Creator account</span></div>
+        <button class="more-button" aria-label="Profile menu">···</button>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><img src="./assets/aniverse-mark.svg" alt=""> aniverse<i>.</i></div>
+        <div class="breadcrumbs"><span>Explore</span><span class="crumb-slash">/</span><b id="page-context">For you</b></div>
+        <div class="top-actions">
+          <label class="search-box"><span>⌕</span><input id="search-input" type="search" placeholder="Search characters, worlds..." aria-label="Search characters and worlds"><kbd>⌘ K</kbd></label>
+          <button class="icon-button notification-button" aria-label="Notifications">♧<i></i></button>
+          <button class="create-button" data-view="create"><span>＋</span> Create</button>
+        </div>
+      </header>
+
+      <section class="view active-view" id="home-view">
+        <div class="welcome-row"><div><div class="eyebrow"><span class="sparkle">✦</span> MONDAY, OCTOBER 21, 2024</div><h1>Your universe, <em>your characters.</em></h1><p class="welcome-sub">A little inspiration for the worlds you’re building.</p></div><button class="outline-button" data-view="characters">Explore all <span>↗</span></button></div>
+        <section class="hero-banner">
+          <div class="hero-art"><div class="hero-orbit orbit-one"></div><div class="hero-orbit orbit-two"></div><img src="./assets/kira-hero.svg" alt="Astra Noct, a silver-haired moon scholar under a violet moon"></div>
+          <div class="hero-content"><div class="feature-pill"><span>✦</span> CREATOR SPOTLIGHT</div><h2>Meet the ones<br>who <em>defy fate.</em></h2><p>Original characters, vivid worlds, and the people who bring them to life.</p><div class="hero-byline"><div class="avatar avatar-mini">MI</div><span>Featured creator <b>@mika.ink</b></span></div><button class="hero-button" data-character="Astra Noct">Meet Astra <span>↗</span></button></div>
+          <div class="hero-index"><span>01</span><i></i>03</div>
+        </section>
+
+        <section class="section-block spotlight-section">
+          <div class="section-heading"><div><div class="eyebrow">FROM THE COMMUNITY</div><h2>Characters to <em>know</em></h2></div><div class="heading-actions"><button class="text-link spoiler-sample" data-character="Astra Noct">View spoiler sample <span>↗</span></button><button class="text-link" data-view="characters">Browse characters <span>↗</span></button></div></div>
+          <div class="character-grid" id="character-grid">
+            <article class="character-card" data-character="Sora Kestrel" data-search="sora kestrel original sci-fi guardian"><button class="card-image card-sora" data-character="Sora Kestrel"><span class="card-art-label">ORIGINAL · SCI-FI</span><img src="./assets/sora.svg" alt="Sora Kestrel in a cobalt flight suit"></button><div class="card-info"><div class="card-name"><div><h3>Sora Kestrel</h3><span>by <b>@kaito.draws</b></span></div><button class="save-button" aria-label="Save Sora Kestrel">♡</button></div><div class="tag-row"><span>Stargazer</span><span>Guardian</span></div></div></article>
+            <article class="character-card" data-character="Yuna Amari" data-search="yuna amari fantasy original healer"><button class="card-image card-yuna" data-character="Yuna Amari"><span class="card-art-label">ORIGINAL · FANTASY</span><img src="./assets/yuna.svg" alt="Yuna Amari, a gentle fantasy healer"></button><div class="card-info"><div class="card-name"><div><h3>Yuna Amari</h3><span>by <b>@lune.paper</b></span></div><button class="save-button saved" aria-label="Saved Yuna Amari">♥</button></div><div class="tag-row"><span>Healer</span><span>Spiritbound</span></div></div></article>
+            <article class="character-card" data-character="Riku Hayashi" data-search="riku hayashi anime ronin action"><button class="card-image card-riku" data-character="Riku Hayashi"><span class="card-art-label official-tag">✦ VERIFIED · ANIME</span><img src="./assets/riku.svg" alt="Riku Hayashi, a stoic ronin beneath falling leaves"></button><div class="card-info"><div class="card-name"><div><h3>Riku Hayashi <span class="verified">✦</span></h3><span>from <b>Crimson Horizon</b></span></div><button class="save-button" aria-label="Save Riku Hayashi">♡</button></div><div class="tag-row"><span>Ronin</span><span>Wind style</span></div></div></article>
+            <article class="character-card" data-character="Ember Vale" data-search="ember vale original cyberpunk rogue"><button class="card-image card-ember" data-character="Ember Vale"><span class="card-art-label">ORIGINAL · CYBERPUNK</span><img src="./assets/ember.svg" alt="Ember Vale in a neon-lit cyberpunk city"></button><div class="card-info"><div class="card-name"><div><h3>Ember Vale</h3><span>by <b>@vexviolet</b></span></div><button class="save-button" aria-label="Save Ember Vale">♡</button></div><div class="tag-row"><span>Rogue</span><span>Techno-mage</span></div></div></article>
+          </div>
+        </section>
+        <section class="lower-grid">
+          <div class="section-block group-preview"><div class="section-heading compact"><div><div class="eyebrow">FIND YOUR PEOPLE</div><h2>Worlds in <em>conversation</em></h2></div><button class="text-link" data-view="groups">See all ↗</button></div><div class="group-card"><div class="group-banner moon-banner"><div class="moon-disc"></div><span>MOONLIT ARCHIVE</span></div><div class="group-card-body"><div class="group-avatar-stack"><span>月</span><span>✧</span><span>夜</span><span>+8</span></div><div class="group-description"><b>Moonlit Archive</b><span>For lore keepers, late-night theories & quiet magic.</span></div><button class="join-button" data-group="Moonlit Archive">Open chat ↗</button></div></div></div>
+          <div class="section-block admin-preview"><div class="section-heading compact"><div><div class="eyebrow">THE PEOPLE BEHIND THE VEIL</div><h2>Meet the <em>guardians</em></h2></div></div><div class="admin-mini-list"><button class="admin-mini" data-character="Nyx Arclight"><img src="./assets/admin-nyx.svg" alt=""><span><b>Nyx Arclight</b><small>Super Admin · The Astral Warden</small></span><i>✦</i></button><button class="admin-mini" data-character="Kael Ronin"><img src="./assets/admin-kael.svg" alt=""><span><b>Kael Ronin</b><small>Moderator · The Crimson Sentinel</small></span><i>✦</i></button></div></div>
+        </section>
+        <footer class="footer"><span>ANIVERSE <i>✦</i> MADE FOR THE WORLDS IN YOUR HEAD</span><span>Guidelines <span>·</span> About <span>·</span> Open source</span></footer>
+      </section>
+      <section class="view" id="characters-view"><div class="page-title"><div class="eyebrow">THE CHARACTER INDEX</div><h1>Meet your next <em>favorite.</em></h1><p>Original creations and beloved icons, all in one place.</p></div><div class="filter-row"><button class="filter-chip selected">All characters</button><button class="filter-chip">Original</button><button class="filter-chip">Verified anime</button><span class="result-count">24 characters</span></div><div class="character-grid expanded-grid" id="all-character-grid"></div></section>
+      <section class="view" id="groups-view"><div class="page-title"><div class="eyebrow">FIND YOUR PEOPLE</div><h1>Worlds in <em>conversation.</em></h1><p>Drop into a fandom corner or start a new universe together.</p></div><div class="group-directory"><article class="directory-card"><div class="directory-cover moon-banner"><div class="moon-disc"></div></div><div class="directory-content"><div class="directory-meta"><span class="live-mark"></span> 12 chatting now</div><h2>Moonlit Archive</h2><p>For lore keepers, late-night theories & quiet magic.</p><div class="directory-bottom"><span>✧ 1.2k members</span><button class="join-button" data-group="Moonlit Archive">Open chat ↗</button></div></div></article><article class="directory-card"><div class="directory-cover coral-cover"><span>✦ ORIGINAL WORLDS ✦</span></div><div class="directory-content"><div class="directory-meta"><span class="live-mark"></span> 8 chatting now</div><h2>Original Worlds</h2><p>Share your OCs, lore drops, and ideas in progress.</p><div class="directory-bottom"><span>✧ 840 members</span><button class="join-button" data-group="Original Worlds">Open chat ↗</button></div></div></article><article class="directory-card"><div class="directory-cover blue-cover"><span>夜 ANIME AFTERHOURS</span></div><div class="directory-content"><div class="directory-meta">Anime · all series</div><h2>Anime Afterhours</h2><p>Episode thoughts and theories, with spoiler-friendly channels.</p><div class="directory-bottom"><span>✧ 3.4k members</span><button class="join-button" data-group="Anime Afterhours">Open chat ↗</button></div></div></article><button class="new-group-card" id="new-group"><span>＋</span><b>Create a group chat</b><small>Bring your fandom or original world together.</small></button></div></section>
+      <section class="view" id="create-view"><div class="page-title"><div class="eyebrow">YOUR WORLD STARTS HERE</div><h1>Make someone <em>unforgettable.</em></h1><p>Build an original character and give your ideas a place to live.</p></div><form class="character-form" id="character-form"><div class="form-main"><label>Character name<input required maxlength="60" placeholder="e.g. Aki of the Glass Sea"></label><div class="form-split"><label>Universe<select><option>Original universe</option><option>Fantasy</option><option>Sci-fi</option><option>Modern / slice of life</option></select></label><label>Personality<input maxlength="120" placeholder="Curious, stubborn, secretly kind..."></label></div><label>Character bio<textarea required maxlength="3000" rows="7" placeholder="Tell their story, their past, their dreams..."></textarea><small>Up to 3,000 characters. Mark spoilers in the details field to show a warning banner.</small></label><div class="form-split"><label>Powers & abilities<input maxlength="240" placeholder="What makes them extraordinary?"></label><label>Tags<input maxlength="100" placeholder="e.g. mage, found family, slow burn"></label></div></div><aside class="form-side"><div class="upload-box"><span class="upload-icon">↥</span><b>Add character art</b><p>Choose up to 8 images for your gallery.</p><label class="upload-button">Select images<input type="file" accept="image/*" multiple hidden id="image-upload"></label><div class="upload-preview" id="upload-preview"></div></div><label class="spoiler-toggle"><input type="checkbox" id="spoiler-check"><span class="toggle-visual"></span><span><b>This character has spoilers</b><small>Add a red warning bar to the profile.</small></span></label><button class="submit-button" type="submit">Create character <span>↗</span></button><p class="approval-note">New characters enter the review queue before appearing in the community.</p></aside></form></section>
+      <section class="view" id="admin-view"><div class="page-title"><div class="eyebrow">ANIVERSE STAFF · DEMO WORKSPACE</div><h1>Keep the worlds <em>welcoming.</em></h1><p>Super Admin and Moderator tools are shown here as an interface preview.</p></div><div class="admin-toolbar"><div class="role-switch"><span>Viewing as</span><button class="role-option active">Super Admin</button><button class="role-option">Moderator Admin</button></div><button class="create-button" id="official-upload">＋ Add official character</button></div><div class="admin-stats"><div><span>In review</span><b id="queue-count">2</b><small>character submissions</small></div><div><span>Community reports</span><b>4</b><small>need a closer look</small></div><div><span>Verified characters</span><b>18</b><small>official entries</small></div></div><div class="admin-queue"><div class="queue-heading"><h2>Character review queue</h2><span>Newest first</span></div><article class="queue-row"><img src="./assets/sora.svg" alt=""><div><b>Aki of the Glass Sea</b><small>by @kai.arata · Original universe</small><p>Navigator, glass sea cartographer. Submitted 18 minutes ago.</p></div><div class="queue-actions"><button class="approve-button">Approve</button><button class="reject-button">Reject</button></div></article><article class="queue-row"><img src="./assets/yuna.svg" alt=""><div><b>Petal Wren</b><small>by @lune.paper · Fantasy</small><p>Spirit gardener with a talent for finding lost things. Submitted 2 hours ago.</p></div><div class="queue-actions"><button class="approve-button">Approve</button><button class="reject-button">Reject</button></div></article></div><div class="admin-queue"><div class="queue-heading"><h2>Community safety</h2><span>Moderator tools</span></div><article class="queue-row safety-row"><div class="safety-avatar">RJ</div><div><b>@redjuno</b><small>3 reports · Harassment in Moonlit Archive</small><p>Review recent reports and apply a moderation action.</p></div><div class="queue-actions"><button class="outline-small">Review reports</button><button class="reject-button ban-button">Ban user</button></div></article></div><p class="demo-notice">Demo controls update this page only. Production roles, reviews and bans need trusted server-side authorization.</p></section>
+      <section class="view" id="profile-view"></section>
+      <section class="view" id="chat-view"></section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <div class="modal-backdrop hidden" id="modal"><div class="modal-card"><button class="modal-close" id="modal-close">×</button><div class="modal-icon">✦</div><h2 id="modal-title">Sign in to Aniverse</h2><p id="modal-copy">Use your Google account to save characters and join the conversation.</p><button class="google-button" id="google-button"><span class="google-g">G</span> Continue with Google</button><small>Gmail accounts only · Your email stays private</small></div></div>
+  <script src="./app.js"></script>
+</body>
+</html>
