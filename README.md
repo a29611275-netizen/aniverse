@@ -38,9 +38,9 @@ The staff desk is labeled as a demo to make the missing server authorization cle
 
 ## Public GitHub Pages deployment
 
-The included workflow builds no dependencies and publishes this folder to GitHub Pages when pushed to the `main` branch of a repository. Put the contents of this folder at the repository root (or adjust the workflow if keeping the `aniverse/` subfolder), then enable **Settings → Pages → GitHub Actions**.
+The public source repository is [a29611275-netizen/aniverse](https://github.com/a29611275-netizen/aniverse). GitHub Pages deploys the root of this project on pushes to `main`.
 
-After the first successful run, the live demo link is shown in the repository’s **Settings → Pages** section. A public repository can be created from the GitHub account that will own the project, then this folder can be committed and pushed there. The current workspace is the separate ECC repository, so it should not be used as Aniverse’s public home.
+**Live demo:** [https://a29611275-netizen.github.io/aniverse/](https://a29611275-netizen.github.io/aniverse/)
 
 ## Files
 
