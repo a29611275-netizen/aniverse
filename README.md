@@ -20,6 +20,7 @@ Then open `http://localhost:8000` from this folder.
 - Group directory and chat preview with a local message composer.
 - Super Admin / Moderator Admin desk preview with approve, reject, report-review, ban, and official-character upload entry points.
 - Gmail-only sign-in entry point.
+- Demo identity `gojoadmin@gamil.com` opens the Super Admin preview. There is no password; this is a public UI simulation, not authentication.
 
 Demo actions stay in the browser and reset on refresh. The form uses a sample portrait for a submitted character; selected images are previewed locally and are not stored or uploaded. The character review queue, moderation tools, roles, and chat are mock data.
 
@@ -34,7 +35,7 @@ This repository is a front-end prototype, not a production community service. Be
 5. **Realtime chat:** Add authenticated message delivery, rate limits, report/block tools, retention rules, and channel-level spoiler guidance.
 6. **Privacy and safety:** Add terms, privacy notice, content reporting, age-appropriate protections, account deletion, and a clear takedown process before inviting the public.
 
-The staff desk is labeled as a demo to make the missing server authorization clear. The preview must not be treated as a real moderation system.
+The staff desk is labeled as a demo to make the missing server authorization clear. The preview identity is public and anyone can use it. It must not be treated as a real moderation system or used to protect real data.
 
 ## Public GitHub Pages deployment
 
